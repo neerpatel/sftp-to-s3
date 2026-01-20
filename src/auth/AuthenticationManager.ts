@@ -67,7 +67,7 @@ export class AuthenticationManager {
         context.algorithm
       );
     } else {
-      this.logger.error('Invalid authentication context - missing required fields', {
+      this.logger.error('Invalid authentication context - missing required fields', undefined, {
         username: context.username,
         method: context.method,
       });

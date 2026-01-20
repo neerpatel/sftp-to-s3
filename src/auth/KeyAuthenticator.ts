@@ -1,4 +1,6 @@
-import { parseKey } from 'ssh2-streams';
+import { utils } from 'ssh2-streams';
+
+const { parseKey } = utils;
 import { UserConfig } from '../config/types';
 import { AuthenticationError } from '../utils/errors';
 import { getLogger } from '../logging/Logger';
@@ -9,7 +11,7 @@ export class KeyAuthenticator {
   public authenticate(user: UserConfig, publicKey: Buffer, algorithm: string): boolean {
     // Verify user has public keys configured
     if (!user.publicKeys || user.publicKeys.length === 0) {
-      this.logger.error('User configured for key auth but no public keys found', {
+      this.logger.error('User configured for key auth but no public keys found', undefined, {
         username: user.username,
       });
       throw new AuthenticationError(
@@ -78,7 +80,7 @@ export class KeyAuthenticator {
     }
   }
 
-  private keysMatch(key1: any, key2: any, algorithm: string): boolean {
+  private keysMatch(key1: any, key2: any, _algorithm: string): boolean {
     // Both keys must be the same type
     if (key1.type !== key2.type) {
       return false;

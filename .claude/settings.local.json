@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm test:*)",
+      "Bash(grep:*)",
+      "Bash(ls:*)",
+      "Bash(node -e:*)",
+      "Bash(npm run build:*)",
+      "Bash(tee:*)"
+    ]
+  }
+}

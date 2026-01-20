@@ -1,0 +1,55 @@
+{
+  "users": [
+    {
+      "username": "user1",
+      "authMethod": "password",
+      "password": "$2b$10$EXAMPLE_USE_npm_run_hash-password_TO_GENERATE",
+      "s3": {
+        "bucket": "my-bucket",
+        "prefix": "user1",
+        "region": "us-east-1"
+      },
+      "permissions": {
+        "allowRead": true,
+        "allowWrite": true,
+        "allowDelete": false
+      }
+    },
+    {
+      "username": "user2",
+      "authMethod": "publickey",
+      "publicKeys": [
+        "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQC... user@host",
+        "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAI... user@host"
+      ],
+      "s3": {
+        "bucket": "my-bucket",
+        "prefix": "user2",
+        "region": "us-east-1"
+      },
+      "permissions": {
+        "allowRead": true,
+        "allowWrite": true,
+        "allowDelete": true
+      }
+    },
+    {
+      "username": "user3",
+      "authMethod": "both",
+      "password": "$2b$10$EXAMPLE_USE_npm_run_hash-password_TO_GENERATE",
+      "publicKeys": [
+        "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQC... user@host"
+      ],
+      "s3": {
+        "bucket": "another-bucket",
+        "prefix": "data/user3",
+        "region": "us-west-2"
+      },
+      "permissions": {
+        "allowRead": true,
+        "allowWrite": false,
+        "allowDelete": false
+      }
+    }
+  ]
+}

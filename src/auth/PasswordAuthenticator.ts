@@ -33,7 +33,7 @@ export class PasswordAuthenticator {
 
     // Verify user has password configured
     if (!user.password) {
-      this.logger.error('User configured for password auth but no password hash found', {
+      this.logger.error('User configured for password auth but no password hash found', undefined, {
         username: user.username,
       });
       throw new AuthenticationError('Authentication configuration error', user.username, 'password');

@@ -1,0 +1,67 @@
+version: '3.8'
+
+services:
+  sftp-to-s3:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: sftp-to-s3
+    ports:
+      - "2222:2222"
+    environment:
+      # Server Configuration
+      - SFTP_PORT=2222
+      - SFTP_HOST_KEY_PATH=/app/keys/ssh_host_rsa_key
+      - SFTP_MAX_CONNECTIONS=100
+      - CONNECTION_TIMEOUT=30000
+
+      # AWS Configuration
+      - AWS_ACCESS_KEY_ID=${AWS_ACCESS_KEY_ID}
+      - AWS_SECRET_ACCESS_KEY=${AWS_SECRET_ACCESS_KEY}
+      - AWS_REGION=${AWS_REGION:-us-east-1}
+
+      # User Configuration
+      - USER_CONFIG_PATH=/app/config/users.json
+
+      # Logging Configuration
+      - LOG_LEVEL=${LOG_LEVEL:-info}
+      - LOG_FORMAT=${LOG_FORMAT:-json}
+
+      # Performance Tuning
+      - STREAM_CHUNK_SIZE=65536
+      - S3_MULTIPART_THRESHOLD=5242880
+
+    volumes:
+      # Mount user configuration (read-only)
+      - ../config:/app/config:ro
+
+      # Mount SSH host keys (persistent)
+      - sftp-keys:/app/keys
+
+      # Mount logs (optional)
+      - sftp-logs:/app/logs
+
+    restart: unless-stopped
+
+    healthcheck:
+      test: ["CMD", "nc", "-z", "localhost", "2222"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+
+    # Resource limits (optional)
+    deploy:
+      resources:
+        limits:
+          cpus: '2'
+          memory: 1G
+        reservations:
+          cpus: '0.5'
+          memory: 256M
+
+volumes:
+  sftp-keys:
+    driver: local
+  sftp-logs:
+    driver: local

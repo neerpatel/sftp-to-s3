@@ -1,0 +1,54 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+
+# Build output
+dist/
+
+# Environment
+.env
+.env.*
+
+# Configuration (will be mounted)
+config/users.json
+
+# SSH keys (will be generated or mounted)
+keys/*
+!keys/.gitkeep
+
+# Logs
+logs/
+*.log
+
+# Tests
+tests/
+*.test.ts
+*.spec.ts
+coverage/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+
+# Documentation
+*.md
+!README.md
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+
+# Temporary
+tmp/
+temp/
+*.tmp

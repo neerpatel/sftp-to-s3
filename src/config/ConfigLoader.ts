@@ -1,5 +1,4 @@
 import * as fs from 'fs';
-import * as path from 'path';
 import { DEFAULT_CONFIG } from './defaults';
 import { AppConfig, UsersConfig } from './types';
 import { validateUsersConfig } from './ConfigValidator';

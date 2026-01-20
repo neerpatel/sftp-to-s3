@@ -138,16 +138,15 @@ export const usersConfigSchema = Joi.object({
     .items(userSchema)
     .min(1)
     .required()
-    .custom((users, helpers) => {
+    .custom((users) => {
       // Check for duplicate usernames
       const usernames = users.map((u: { username: string }) => u.username);
       const duplicates = usernames.filter(
         (name: string, index: number) => usernames.indexOf(name) !== index
       );
       if (duplicates.length > 0) {
-        return helpers.error('any.invalid', {
-          message: `Duplicate usernames found: ${duplicates.join(', ')}`,
-        });
+        const uniqueDuplicates = [...new Set(duplicates)];
+        throw new Error(`Duplicate usernames found: ${uniqueDuplicates.join(', ')}`);
       }
       return users;
     })
