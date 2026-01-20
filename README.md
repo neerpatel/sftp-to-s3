@@ -14,22 +14,16 @@
 <br />
 <div align="center">
   <a href="https://github.com/neerpatel/sftp-to-s3">
-    <img src="images/logo.png" alt="Logo" width="80" height="80">
+    <img src="docs/img/logo.png" alt="Logo" >
   </a>
 
 <h3 align="center">SFTP-to-S3 Proxy Server</h3>
 
 <div align="center">
 
-[![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![AWS S3](https://img.shields.io/badge/AWS%20S3-FF9900?style=for-the-badge&logo=amazons3&logoColor=white)](https://aws.amazon.com/s3/)
-[![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
+[![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/) [![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/) [![AWS S3](https://img.shields.io/badge/AWS%20S3-FF9900?style=for-the-badge&logo=amazons3&logoColor=white)](https://aws.amazon.com/s3/) [![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
 
-[![License: ISC](https://img.shields.io/badge/License-ISC-blue.svg?style=flat-square)](LICENSE)
-[![Stars](https://img.shields.io/github/stars/neerpatel/upsapi?style=flat-square)](https://github.com/neerpatel/upsapi/stargazers)
-[![Issues](https://img.shields.io/github/issues/neerpatel/upsapi?style=flat-square)](https://github.com/neerpatel/upsapi/issues)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md)
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg?style=flat-square)](LICENSE) [![Stars](https://img.shields.io/github/stars/neerpatel/sftp-to-s3?style=flat-square)](https://github.com/neerpatel/sftp-to-s3/stargazers) [![Issues](https://img.shields.io/github/issues/neerpatel/sftp-to-s3?style=flat-square)](https://github.com/neerpatel/sftp-to-s3/issues) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md)
 
 </div>
   <p align="center">
@@ -38,8 +32,6 @@
     <a href="https://github.com/neerpatel/sftp-to-s3"><strong>Explore the docs »</strong></a>
     <br />
     <br />
-    <a href="https://github.com/neerpatel/sftp-to-s3">View Demo</a>
-    ·
     <a href="https://github.com/neerpatel/sftp-to-s3/issues/new?labels=bug&template=bug-report---.md">Report Bug</a>
     ·
     <a href="https://github.com/neerpatel/sftp-to-s3/issues/new?labels=enhancement&template=feature-request---.md">Request Feature</a>
@@ -86,15 +78,6 @@ A containerized SFTP server that proxies all file operations to AWS S3. This pro
 - ✅ Production-ready Docker container
 - ✅ Streaming I/O for large files
 - ✅ Connection pooling and performance optimization
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-### Built With
-
-* [![Node.js][Node.js]][Node-url]
-* [![TypeScript][TypeScript]][TypeScript-url]
-* [![AWS S3][AWS]][AWS-url]
-* [![Docker][Docker]][Docker-url]
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -289,7 +272,7 @@ Don't forget to give the project a star! Thanks again!
 <!-- LICENSE -->
 ## License
 
-Distributed under the MIT License. See `LICENSE` for more information.
+Distributed under the GNU General Public License v3.0. See `LICENSE` for more information.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
