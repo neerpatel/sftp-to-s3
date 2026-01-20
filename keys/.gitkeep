@@ -1,0 +1,2 @@
+# This directory will contain SSH host keys
+# Keys should be generated on first run or mounted as volumes
